@@ -3,96 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Afifa Shirin | Data Analyst</title>
+<title>Afifa Shirin | Data Analyst Portfolio</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f4f7fc;color:#17243b;line-height:1.7}
-header{background:#071b3b;color:white;padding:25px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-header h2{color:#65c5ff}
-nav a{color:white;text-decoration:none;margin:10px}
-.hero{background:linear-gradient(135deg,#071b3b,#164b80);color:white;text-align:center;padding:85px 20px}
-.hero h1{font-size:40px;margin:10px}
-.hero p{font-size:18px}
-.btn{display:inline-block;background:#48b9f5;color:#071b3b;padding:12px 25px;margin-top:22px;border-radius:6px;text-decoration:none;font-weight:bold}
-section{padding:55px 9%;max-width:1100px;margin:auto}
-h2{color:#0b315d;margin-bottom:20px}
-.skills,.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
-.card{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 12px #dce3ed}
-.card h3{color:#164b80;margin-bottom:10px}
-footer{background:#071b3b;color:white;text-align:center;padding:25px}
-a{color:#1685c0}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#071426;color:#eef5ff;line-height:1.7}
+nav{position:sticky;top:0;background:#0b1d35;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;z-index:10}
+.logo{font-size:22px;font-weight:bold;color:#55c8ff}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:90px 8%;text-align:center;background:linear-gradient(135deg,#071426,#123b68)}
+.hero h1{font-size:clamp(35px,7vw,58px);margin:12px 0}
+.hero h1 span{color:#55c8ff}
+.hero p{color:#c3d5eb;font-size:18px}
+.btn{display:inline-block;background:#42bafa;color:#061426;padding:12px 24px;border-radius:7px;text-decoration:none;font-weight:bold;margin:18px 8px}
+.btn.outline{background:transparent;color:#55c8ff;border:1px solid #55c8ff}
+section{padding:65px 8%;max-width:1150px;margin:auto}
+.heading{font-size:30px;color:#55c8ff;margin-bottom:25px}
+.about,.card{background:#10243e;padding:25px;border:1px solid #244365;border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.skill{background:#10243e;border:1px solid #244365;padding:22px;border-radius:12px;text-align:center}
+.skill span{color:#55c8ff;font-weight:bold}
+.card h3{color:#55c8ff;margin-bottom:12px}
+.card p{color:#c6d6e8}
+.card a{color:#55c8ff;display:inline-block;margin-top:12px}
+.card img{width:100%;border-radius:8px;margin-bottom:15px}
+.contact a{color:#55c8ff;text-decoration:none}
+footer{text-align:center;background:#0b1d35;padding:25px;color:#9eb3cc}
+@media(max-width:600px){nav{flex-direction:column;gap:12px}nav a{margin:5px;font-size:12px}.hero{padding:65px 6%}section{padding:45px 6%}}
 </style>
 </head>
 <body>
 
-<header>
-<h2>Afifa Shirin</h2>
 <nav>
+<div class="logo">Afifa Shirin</div>
+<div>
+<a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
+</div>
 </nav>
-</header>
 
-<div class="hero">
-<h1>Hi, I'm Afifa Shirin</h1>
-<h3>Aspiring Data Analyst</h3>
-<p>Data Analytics Fresher | Turning Data into Insights</p>
-<a class="btn" href="#projects">View My Projects</a>
+<div class="hero" id="home">
+<p>WELCOME TO MY PORTFOLIO</p>
+<h1>Hi, I'm <span>Afifa Shirin</span></h1>
+<h2>Aspiring Data Analyst</h2>
+<p>Turning Data into Meaningful Insights</p>
+<a class="btn" href="#projects">Explore Projects</a>
+<a class="btn outline" href="#contact">Contact Me</a>
 </div>
 
 <section id="about">
-<h2>About Me</h2>
-<p>I am a passionate Data Analytics fresher with knowledge of Excel, SQL, Python and Power BI. I enjoy analysing data, discovering insights and creating meaningful dashboards. I am looking for opportunities to start my career in Data Analytics.</p>
+<h2 class="heading">About Me</h2>
+<div class="about">
+<p>I am a passionate Data Analytics fresher with knowledge of Excel, SQL, Python, Pandas, NumPy and Power BI. I enjoy exploring datasets, identifying trends and creating interactive dashboards. I am looking for an opportunity to begin my career as a Data Analyst and contribute to data-driven decisions.</p>
+</div>
 </section>
 
 <section id="skills">
-<h2>My Skills</h2>
-<div class="skills">
-<div class="card">Excel & Advanced Excel</div>
-<div class="card">SQL & MySQL</div>
-<div class="card">Python</div>
-<div class="card">Pandas & NumPy</div>
-<div class="card">Power BI</div>
-<div class="card">Data Visualization</div>
+<h2 class="heading">Technical Skills</h2>
+<div class="grid">
+<div class="skill"><span>Excel</span><p>Advanced Excel</p></div>
+<div class="skill"><span>SQL</span><p>MySQL & Queries</p></div>
+<div class="skill"><span>Python</span><p>Data Analysis</p></div>
+<div class="skill"><span>Pandas</span><p>Data Manipulation</p></div>
+<div class="skill"><span>NumPy</span><p>Numerical Analysis</p></div>
+<div class="skill"><span>Power BI</span><p>Dashboard & Visualization</p></div>
 </div>
 </section>
 
 <section id="projects">
-<h2>My Projects</h2>
-<div class="projects">
+<h2 class="heading">My Projects</h2>
+<div class="grid">
+
 <div class="card">
 <h3>Data Science Job Salary Insights</h3>
 <p>Analysed job opportunities, salary trends, experience levels and employment types using Power BI.</p>
-<p><a href="https://github.com/aaffiffaaa/afifa.github.io/blob/main/DATA%20SCIENCE%20JOB%20INSIGHT-%20Project.pbix" target="_blank">View Project</a></p>
-</div>
-<div class="card">
-<h3>Hospital Patient Data Analysis</h3>
-<p>SQL project exploring hospital patient data and extracting useful insights.</p>
-<p><a href="https://github.com/aaffiffaaa/afifa.github.io/blob/main/hospital%20patient%20data%20analysis.sql" target="_blank">View Project</a></p>
+<p><b>Tools:</b> Power BI</p>
+<a href="DATA%20SCIENCE%20JOB%20INSIGHT-%20Project.pbix">View Project File →</a>
 </div>
 
 <div class="card">
-<h3>Android Malware Machine Learning Project</h3>
-<p>Machine learning project on Android malware.</p>
-<p><a href="https://github.com/aaffiffaaa/afifa.github.io" target="_blank">View Files</a></p>
+<h3>Auto Sales Dashboard</h3>
+<p>Explored sales data and created an interactive dashboard to understand sales performance.</p>
+<p><b>Tools:</b> Excel</p>
+<a href="Auto%20Sales%20data%20project%20(1).xlsx">View Project File →</a>
 </div>
+
 <div class="card">
-<h3>n8n Telegram Bot Workflow</h3>
-<p>Automation workflow built in n8n with a Telegram bot and LinkedIn.</p>
-<p><a href="https://github.com/aaffiffaaa/afifa.github.io/blob/main/n8n-telegram-bot-linkedin-actual-workflow.png" target="_blank">View Workflow</a></p>
+<h3>Hospital Patient Data Analysis</h3>
+<p>Used SQL queries to explore patient data and extract meaningful insights.</p>
+<p><b>Tools:</b> SQL</p>
+<a href="hospital%20patient%20data%20analysis.sql">View SQL File →</a>
 </div>
+
 </div>
 </section>
 
 <section id="contact">
-  
-<h2>Contact Me</h2>
-  <p><a href="AFIFA%20SHIRIN%20CP%20-%20RESUME.pdf" target="_blank">Download Resume</a></p>
+<h2 class="heading">Contact Me</h2>
+<div class="about contact">
 <p>Email: <a href="mailto:azeezcp2333@gmail.com">azeezcp2333@gmail.com</a></p>
-<p>Phone: 7902562325</p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/afifa-shirin-cp-06452a384">My LinkedIn Profile</a></p>
+<p>Phone: <a href="tel:7902562325">7902562325</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/afifa-shirin-cp-06452a384" target="_blank">Visit My LinkedIn</a></p>
+</div>
 </section>
 
 <footer>
